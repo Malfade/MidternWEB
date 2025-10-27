@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration - Engineering College</title>
+    <meta name="description" content="Apply to Engineering College. Complete registration form with program selection, personal information, and application requirements.">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-gear-fill me-2"></i>Engineering College
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About &amp; Programs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="admissions.html">Admissions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="student-life.html">Student Life</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-outline-light ms-2 px-3 active" href="registration.html">Apply Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1>Apply to Engineering College</h1>
+                    <p class="lead">Start your journey to engineering excellence today</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="content-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="content-card">
+                        <div class="text-center mb-4">
+                            <h2 class="section-title">Application Form</h2>
+                            <p class="section-lead">Please fill out all required fields to complete your application.</p>
+                        </div>
+                        
+                        <!-- Success Message (hidden by default) -->
+                        <div id="successMessage" class="alert alert-success d-none" role="alert">
+                            <i class="bi bi-check-circle-fill me-2"></i>
+                            <strong>Application Submitted Successfully!</strong> Thank you for your interest in Engineering College. We will contact you within 2-3 business days.
+                        </div>
+                        
+                        <form id="registrationForm" novalidate>
+                                <!-- Personal Information Section -->
+                                <div class="mb-5">
+                                    <h4 class="fw-bold text-primary mb-3">
+                                        <i class="bi bi-person me-2"></i>Personal Information
+                                    </h4>
+                                    <div class="row g-3">
+                                        <div class="col-12">
+                                            <label for="fullName" class="form-label">Full Name *</label>
+                                            <input type="text" class="form-control" id="fullName" name="fullName" required>
+                                            <div class="invalid-feedback">
+                                                Please provide your full name.
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="email" class="form-label">Email Address *</label>
+                                            <input type="email" class="form-control" id="email" name="email" required>
+                                            <div class="invalid-feedback">
+                                                Please provide a valid email address.
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="phone" class="form-label">Phone Number *</label>
+                                            <input type="tel" class="form-control" id="phone" name="phone" required>
+                                            <div class="invalid-feedback">
+                                                Please provide a valid phone number.
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="address" class="form-label">Address *</label>
+                                            <textarea class="form-control" id="address" name="address" rows="2" required></textarea>
+                                            <div class="invalid-feedback">
+                                                Please provide your address.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Academic Information Section -->
+                                <div class="mb-5">
+                                    <h4 class="fw-bold text-primary mb-3">
+                                        <i class="bi bi-mortarboard me-2"></i>Academic Information
+                                    </h4>
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label for="program" class="form-label">Desired Program *</label>
+                                            <select class="form-select" id="program" name="program" required>
+                                                <option value="">Select a program</option>
+                                                <option value="computer-engineering">Computer Engineering</option>
+                                                <option value="mechanical-engineering">Mechanical Engineering</option>
+                                                <option value="electrical-engineering">Electrical Engineering</option>
+                                                <option value="civil-engineering">Civil Engineering</option>
+                                                <option value="robotics-engineering">Robotics Engineering</option>
+                                                <option value="cybersecurity">Cybersecurity</option>
+                                            </select>
+                                            <div class="invalid-feedback">
+                                                Please select a program.
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="studyMode" class="form-label">Study Mode *</label>
+                                            <div class="mt-2">
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" name="studyMode" id="fullTime" value="full-time" required>
+                                                    <label class="form-check-label" for="fullTime">Full Time</label>
+                                                </div>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" name="studyMode" id="partTime" value="part-time" required>
+                                                    <label class="form-check-label" for="partTime">Part Time</label>
+                                                </div>
+                                            </div>
+                                            <div class="invalid-feedback">
+                                                Please select a study mode.
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="intakeDate" class="form-label">Intended Intake *</label>
+                                            <input type="date" class="form-control" id="intakeDate" name="intakeDate" min="2024-01-01" required>
+                                            <div class="invalid-feedback">
+                                                Please select a valid intake date from the current year or later.
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="scholarshipInterest" class="form-label">Scholarship Interest (Optional)</label>
+                                            <select class="form-select" id="scholarshipInterest" name="scholarshipInterest">
+                                                <option value="">No scholarship interest</option>
+                                                <option value="academic-merit">Academic Merit Scholarship</option>
+                                                <option value="need-based">Need-Based Scholarship</option>
+                                                <option value="athletic">Athletic Scholarship</option>
+                                                <option value="diversity">Diversity Scholarship</option>
+                                                <option value="leadership">Leadership Scholarship</option>
+                                            </select>
+                                            <div class="form-text">Select if you're interested in any scholarship opportunities</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Account Security Section -->
+                                <div class="mb-5">
+                                    <h4 class="fw-bold text-primary mb-3">
+                                        <i class="bi bi-shield-lock me-2"></i>Account Security
+                                    </h4>
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label for="password" class="form-label">Password *</label>
+                                            <input type="password" class="form-control" id="password" name="password" required>
+                                            <div class="form-text">Password must be at least 8 characters long</div>
+                                            <div class="invalid-feedback">
+                                                Please provide a valid password.
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="confirmPassword" class="form-label">Confirm Password *</label>
+                                            <input type="password" class="form-control" id="confirmPassword" name="confirmPassword" required>
+                                            <div class="invalid-feedback">
+                                                Passwords do not match.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Additional Information Section -->
+                                <div class="mb-5">
+                                    <h4 class="fw-bold text-primary mb-3">
+                                        <i class="bi bi-info-circle me-2"></i>Additional Information
+                                    </h4>
+                                    <div class="row g-3">
+                                        <div class="col-12">
+                                            <label for="referralSource" class="form-label">How did you hear about us?</label>
+                                            <select class="form-select" id="referralSource" name="referralSource">
+                                                <option value="">Select an option</option>
+                                                <option value="website">College Website</option>
+                                                <option value="social-media">Social Media</option>
+                                                <option value="friend-family">Friend or Family</option>
+                                                <option value="high-school">High School Counselor</option>
+                                                <option value="college-fair">College Fair</option>
+                                                <option value="other">Other</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="additionalInfo" class="form-label">Additional Information</label>
+                                            <textarea class="form-control" id="additionalInfo" name="additionalInfo" rows="3" placeholder="Tell us anything else you'd like us to know about your application..."></textarea>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Terms and Conditions -->
+                                <div class="mb-4">
+                                    <h4 class="fw-bold text-primary mb-3">
+                                        <i class="bi bi-file-text me-2"></i>Terms and Conditions
+                                    </h4>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="termsAgreement" name="termsAgreement" required>
+                                        <label class="form-check-label" for="termsAgreement">
+                                            I agree to the <a href="#" class="text-primary">Terms of Service</a> and <a href="#" class="text-primary">Privacy Policy</a> *
+                                        </label>
+                                        <div class="invalid-feedback">
+                                            You must agree to the terms and conditions.
+                                        </div>
+                                    </div>
+                                    <div class="form-check mt-2">
+                                        <input class="form-check-input" type="checkbox" id="newsletterSubscription" name="newsletterSubscription">
+                                        <label class="form-check-label" for="newsletterSubscription">
+                                            I would like to receive updates and newsletters from Engineering College
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- Submit Button -->
+                                <div class="text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg px-5">
+                                        <i class="bi bi-send me-2"></i>Submit Application
+                                    </button>
+                                </div>
+                            </form>
+                            
+                            <!-- Success/Error Messages -->
+                            <div id="registrationAlert" class="alert mt-4 d-none" role="alert"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Tips -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="display-5 fw-bold text-primary mb-3">Application Tips</h2>
+                    <p class="lead text-muted">
+                        Follow these tips to ensure your application is complete and competitive.
+                    </p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="bi bi-check-circle text-success display-4 mb-3"></i>
+                            <h5 class="fw-bold">Complete All Fields</h5>
+                            <p class="text-muted">Ensure all required fields are filled out accurately and completely.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="bi bi-file-earmark-text text-success display-4 mb-3"></i>
+                            <h5 class="fw-bold">Prepare Documents</h5>
+                            <p class="text-muted">Have your transcripts, test scores, and other documents ready for submission.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="bi bi-clock text-success display-4 mb-3"></i>
+                            <h5 class="fw-bold">Submit Early</h5>
+                            <p class="text-muted">Submit your application well before the deadline to avoid any last-minute issues.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h3 class="fw-bold mb-3">Questions About the Application?</h3>
+                    <p class="lead mb-0">Our admissions team is here to help you through the application process.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <a href="contact.html" class="btn btn-warning btn-lg">
+                        <i class="bi bi-telephone me-2"></i>Contact Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="bi bi-gear-fill me-2"></i>Engineering College
+                    </h5>
+                    <p class="text-light">
+                        Excellence in engineering education for over 25 years. 
+                        Shaping the future through innovative learning and research.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="text-light me-3" aria-label="Follow us on Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-light me-3" aria-label="Follow us on Twitter"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-light me-3" aria-label="Connect with us on LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-light me-3" aria-label="Follow us on Instagram"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+                        <li><a href="admissions.html" class="text-light text-decoration-none">Admissions</a></li>
+                        <li><a href="student-life.html" class="text-light text-decoration-none">Student Life</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3">Programs</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html#computer-engineering" class="text-light text-decoration-none">Computer Engineering</a></li>
+                        <li><a href="about.html#mechanical-engineering" class="text-light text-decoration-none">Mechanical Engineering</a></li>
+                        <li><a href="about.html#electrical-engineering" class="text-light text-decoration-none">Electrical Engineering</a></li>
+                        <li><a href="about.html#civil-engineering" class="text-light text-decoration-none">Civil Engineering</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3">Contact Info</h6>
+                    <ul class="list-unstyled text-light">
+                        <li><i class="bi bi-geo-alt me-2"></i>123 Engineering Ave, Tech City</li>
+                        <li><i class="bi bi-telephone me-2"></i>+1 (555) 123-4567</li>
+                        <li><i class="bi bi-envelope me-2"></i>info@engineeringcollege.edu</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Engineering College. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
